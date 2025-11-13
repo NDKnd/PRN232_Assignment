@@ -1,0 +1,79 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "⚙️ Debug Backend",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/NguyenDangKhoi_ SE1716_A02_BE.sln/NguyenDangKhoi_ SE1716_A02_BE.sln/bin/Debug/net8.0/NguyenDangKhoi_ SE1716_A02_BE.sln.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/NguyenDangKhoi_ SE1716_A02_BE.sln/NguyenDangKhoi_ SE1716_A02_BE.sln",
+      "stopAtEntry": false,
+      "serverReadyAction": {
+        "action": "openExternally",
+        "pattern": "\\bNow listening on:\\s+(https?://\\S+)",
+        "uriFormat": "%s/swagger"
+      },
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    },
+    {
+      "name": "🎨 Debug Frontend (Brave)",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:3000",
+      "webRoot": "${workspaceFolder}/NguyenDangKhoi_SE1716_A02_FE",
+      "runtimeExecutable": "C:/Program Files/BraveSoftware/Brave-Browser/Application/brave.exe",
+      "runtimeArgs": ["--remote-debugging-port=9222"],
+      "sourceMaps": true,
+      "smartStep": true,
+      "skipFiles": ["**/node_modules/**", "<node_internals>/**", "**/_next/**"],
+      "sourceMapPathOverrides": {
+        "webpack://_N_E/*": "${webRoot}/*",
+        "webpack:///./*": "${webRoot}/*",
+        "webpack:///src/*": "${webRoot}/*"
+      },
+      "resolveSourceMapLocations": [
+        "${workspaceFolder}/NguyenDangKhoi_SE1716_A02_FE/**",
+        "!**/node_modules/**"
+      ],
+      "preLaunchTask": "npm: dev - FE"
+    },
+    {
+      "name": "🎨 Debug Frontend (Chrome)",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:3000",
+      "webRoot": "${workspaceFolder}/NguyenDangKhoi_SE1716_A02_FE",
+      "sourceMaps": true,
+      "smartStep": true,
+      "skipFiles": ["**/node_modules/**", "<node_internals>/**", "**/_next/**"],
+      "sourceMapPathOverrides": {
+        "webpack://_N_E/*": "${webRoot}/*",
+        "webpack:///./*": "${webRoot}/*",
+        "webpack:///src/*": "${webRoot}/*"
+      }
+    },
+    {
+      "name": "Attach to Brave",
+      "type": "chrome",
+      "request": "attach",
+      "port": 9222,
+      "webRoot": "${workspaceFolder}/NguyenDangKhoi_SE1716_A02_FE",
+      "urlFilter": "http://localhost:3000/*"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "🚀 Debug BE and FE",
+      "configurations": ["⚙️ Debug Backend", "🎨 Debug Frontend (Brave)"],
+      "presentation": {
+        "hidden": false,
+        "group": "Full Stack",
+        "order": 1
+      }
+    }
+  ]
+}

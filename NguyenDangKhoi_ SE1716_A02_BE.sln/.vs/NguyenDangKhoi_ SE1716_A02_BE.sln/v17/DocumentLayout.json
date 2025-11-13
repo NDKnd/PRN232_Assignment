@@ -1,0 +1,476 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{09E44240-9942-447A-B846-8A855AF1594D}|NguyenDangKhoi_ SE1716_A02_BE.sln\\NguyenDangKhoi_ SE1716_A02_BE.sln.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\nguyendangkhoi_ se1716_a02_be.sln\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09E44240-9942-447A-B846-8A855AF1594D}|NguyenDangKhoi_ SE1716_A02_BE.sln\\NguyenDangKhoi_ SE1716_A02_BE.sln.csproj|solutionrelative:nguyendangkhoi_ se1716_a02_be.sln\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09E44240-9942-447A-B846-8A855AF1594D}|NguyenDangKhoi_ SE1716_A02_BE.sln\\NguyenDangKhoi_ SE1716_A02_BE.sln.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\nguyendangkhoi_ se1716_a02_be.sln\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09E44240-9942-447A-B846-8A855AF1594D}|NguyenDangKhoi_ SE1716_A02_BE.sln\\NguyenDangKhoi_ SE1716_A02_BE.sln.csproj|solutionrelative:nguyendangkhoi_ se1716_a02_be.sln\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D12E075-3D65-4D7A-A829-5E5CD72DE692}|BOs\\BOs.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\bos\\dtos\\createnewsarticlerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D12E075-3D65-4D7A-A829-5E5CD72DE692}|BOs\\BOs.csproj|solutionrelative:bos\\dtos\\createnewsarticlerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09E44240-9942-447A-B846-8A855AF1594D}|NguyenDangKhoi_ SE1716_A02_BE.sln\\NguyenDangKhoi_ SE1716_A02_BE.sln.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\nguyendangkhoi_ se1716_a02_be.sln\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{09E44240-9942-447A-B846-8A855AF1594D}|NguyenDangKhoi_ SE1716_A02_BE.sln\\NguyenDangKhoi_ SE1716_A02_BE.sln.csproj|solutionrelative:nguyendangkhoi_ se1716_a02_be.sln\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D12E075-3D65-4D7A-A829-5E5CD72DE692}|BOs\\BOs.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\bos\\bos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4D12E075-3D65-4D7A-A829-5E5CD72DE692}|BOs\\BOs.csproj|solutionrelative:bos\\bos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09E44240-9942-447A-B846-8A855AF1594D}|NguyenDangKhoi_ SE1716_A02_BE.sln\\NguyenDangKhoi_ SE1716_A02_BE.sln.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\nguyendangkhoi_ se1716_a02_be.sln\\controllers\\newsarticlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09E44240-9942-447A-B846-8A855AF1594D}|NguyenDangKhoi_ SE1716_A02_BE.sln\\NguyenDangKhoi_ SE1716_A02_BE.sln.csproj|solutionrelative:nguyendangkhoi_ se1716_a02_be.sln\\controllers\\newsarticlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B27AC90-B0F6-4A94-A002-B52EC5E86BFD}|Services\\Services.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B27AC90-B0F6-4A94-A002-B52EC5E86BFD}|Services\\Services.csproj|solutionrelative:services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D12E075-3D65-4D7A-A829-5E5CD72DE692}|BOs\\BOs.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\bos\\models\\systemaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D12E075-3D65-4D7A-A829-5E5CD72DE692}|BOs\\BOs.csproj|solutionrelative:bos\\models\\systemaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC3AE29E-708F-483E-9D51-54A4010626B0}|DAOs\\DAOs.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\daos\\systemaccountdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC3AE29E-708F-483E-9D51-54A4010626B0}|DAOs\\DAOs.csproj|solutionrelative:daos\\systemaccountdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC3AE29E-708F-483E-9D51-54A4010626B0}|DAOs\\DAOs.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\daos\\categorydao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC3AE29E-708F-483E-9D51-54A4010626B0}|DAOs\\DAOs.csproj|solutionrelative:daos\\categorydao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC3AE29E-708F-483E-9D51-54A4010626B0}|DAOs\\DAOs.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\daos\\newsarticledao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC3AE29E-708F-483E-9D51-54A4010626B0}|DAOs\\DAOs.csproj|solutionrelative:daos\\newsarticledao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B27AC90-B0F6-4A94-A002-B52EC5E86BFD}|Services\\Services.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\services\\newsarticleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B27AC90-B0F6-4A94-A002-B52EC5E86BFD}|Services\\Services.csproj|solutionrelative:services\\newsarticleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B27AC90-B0F6-4A94-A002-B52EC5E86BFD}|Services\\Services.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\services\\inewsarticleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B27AC90-B0F6-4A94-A002-B52EC5E86BFD}|Services\\Services.csproj|solutionrelative:services\\inewsarticleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D377D7E-79D0-4581-AABB-CF44AA56ECA8}|Repositories\\Repositories.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\repositories\\newsarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D377D7E-79D0-4581-AABB-CF44AA56ECA8}|Repositories\\Repositories.csproj|solutionrelative:repositories\\newsarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC3AE29E-708F-483E-9D51-54A4010626B0}|DAOs\\DAOs.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\daos\\tagdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC3AE29E-708F-483E-9D51-54A4010626B0}|DAOs\\DAOs.csproj|solutionrelative:daos\\tagdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D377D7E-79D0-4581-AABB-CF44AA56ECA8}|Repositories\\Repositories.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\repositories\\tagrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D377D7E-79D0-4581-AABB-CF44AA56ECA8}|Repositories\\Repositories.csproj|solutionrelative:repositories\\tagrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D377D7E-79D0-4581-AABB-CF44AA56ECA8}|Repositories\\Repositories.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\repositories\\systemaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D377D7E-79D0-4581-AABB-CF44AA56ECA8}|Repositories\\Repositories.csproj|solutionrelative:repositories\\systemaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D377D7E-79D0-4581-AABB-CF44AA56ECA8}|Repositories\\Repositories.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\repositories\\isystemaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D377D7E-79D0-4581-AABB-CF44AA56ECA8}|Repositories\\Repositories.csproj|solutionrelative:repositories\\isystemaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D377D7E-79D0-4581-AABB-CF44AA56ECA8}|Repositories\\Repositories.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\repositories\\inewsarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D377D7E-79D0-4581-AABB-CF44AA56ECA8}|Repositories\\Repositories.csproj|solutionrelative:repositories\\inewsarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D377D7E-79D0-4581-AABB-CF44AA56ECA8}|Repositories\\Repositories.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D377D7E-79D0-4581-AABB-CF44AA56ECA8}|Repositories\\Repositories.csproj|solutionrelative:repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D377D7E-79D0-4581-AABB-CF44AA56ECA8}|Repositories\\Repositories.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D377D7E-79D0-4581-AABB-CF44AA56ECA8}|Repositories\\Repositories.csproj|solutionrelative:repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC3AE29E-708F-483E-9D51-54A4010626B0}|DAOs\\DAOs.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\daos\\funewsmanagementsystemdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC3AE29E-708F-483E-9D51-54A4010626B0}|DAOs\\DAOs.csproj|solutionrelative:daos\\funewsmanagementsystemdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09E44240-9942-447A-B846-8A855AF1594D}|NguyenDangKhoi_ SE1716_A02_BE.sln\\NguyenDangKhoi_ SE1716_A02_BE.sln.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\nguyendangkhoi_ se1716_a02_be.sln\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09E44240-9942-447A-B846-8A855AF1594D}|NguyenDangKhoi_ SE1716_A02_BE.sln\\NguyenDangKhoi_ SE1716_A02_BE.sln.csproj|solutionrelative:nguyendangkhoi_ se1716_a02_be.sln\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09E44240-9942-447A-B846-8A855AF1594D}|NguyenDangKhoi_ SE1716_A02_BE.sln\\NguyenDangKhoi_ SE1716_A02_BE.sln.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\nguyendangkhoi_ se1716_a02_be.sln\\controllers\\systemaccountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09E44240-9942-447A-B846-8A855AF1594D}|NguyenDangKhoi_ SE1716_A02_BE.sln\\NguyenDangKhoi_ SE1716_A02_BE.sln.csproj|solutionrelative:nguyendangkhoi_ se1716_a02_be.sln\\controllers\\systemaccountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B27AC90-B0F6-4A94-A002-B52EC5E86BFD}|Services\\Services.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\services\\systemaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B27AC90-B0F6-4A94-A002-B52EC5E86BFD}|Services\\Services.csproj|solutionrelative:services\\systemaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D12E075-3D65-4D7A-A829-5E5CD72DE692}|BOs\\BOs.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\bos\\dtos\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D12E075-3D65-4D7A-A829-5E5CD72DE692}|BOs\\BOs.csproj|solutionrelative:bos\\dtos\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D12E075-3D65-4D7A-A829-5E5CD72DE692}|BOs\\BOs.csproj|d:\\personal\\school\\chuyennghanh8\\prn232\\assignment02\\nguyendangkhoi_ se1716_a02_be.sln\\bos\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D12E075-3D65-4D7A-A829-5E5CD72DE692}|BOs\\BOs.csproj|solutionrelative:bos\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 27,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "INewsArticleService.cs",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Services\\INewsArticleService.cs",
+              "RelativeDocumentMoniker": "Services\\INewsArticleService.cs",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Services\\INewsArticleService.cs",
+              "RelativeToolTip": "Services\\INewsArticleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T14:12:58.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TagRepository.cs",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Repositories\\TagRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\TagRepository.cs",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Repositories\\TagRepository.cs",
+              "RelativeToolTip": "Repositories\\TagRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T10:12:21.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateNewsArticleRequest.cs",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\BOs\\DTOs\\CreateNewsArticleRequest.cs",
+              "RelativeDocumentMoniker": "BOs\\DTOs\\CreateNewsArticleRequest.cs",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\BOs\\DTOs\\CreateNewsArticleRequest.cs",
+              "RelativeToolTip": "BOs\\DTOs\\CreateNewsArticleRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T09:29:08.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NewsArticleService.cs",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Services\\NewsArticleService.cs",
+              "RelativeDocumentMoniker": "Services\\NewsArticleService.cs",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Services\\NewsArticleService.cs",
+              "RelativeToolTip": "Services\\NewsArticleService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAkwC8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:53:11.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SystemAccount.cs",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\BOs\\Models\\SystemAccount.cs",
+              "RelativeDocumentMoniker": "BOs\\Models\\SystemAccount.cs",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\BOs\\Models\\SystemAccount.cs",
+              "RelativeToolTip": "BOs\\Models\\SystemAccount.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T04:07:55.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SystemAccountController.cs",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Controllers\\SystemAccountController.cs",
+              "RelativeDocumentMoniker": "NguyenDangKhoi_ SE1716_A02_BE.sln\\Controllers\\SystemAccountController.cs",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Controllers\\SystemAccountController.cs",
+              "RelativeToolTip": "NguyenDangKhoi_ SE1716_A02_BE.sln\\Controllers\\SystemAccountController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAAC8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T03:59:53.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NewsArticleController.cs",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Controllers\\NewsArticleController.cs",
+              "RelativeDocumentMoniker": "NguyenDangKhoi_ SE1716_A02_BE.sln\\Controllers\\NewsArticleController.cs",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Controllers\\NewsArticleController.cs",
+              "RelativeToolTip": "NguyenDangKhoi_ SE1716_A02_BE.sln\\Controllers\\NewsArticleController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAADgvz8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T03:59:52.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "NguyenDangKhoi_ SE1716_A02_BE.sln\\Controllers\\CategoryController.cs",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "NguyenDangKhoi_ SE1716_A02_BE.sln\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:42:48.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "NguyenDangKhoi_ SE1716_A02_BE.sln\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "NguyenDangKhoi_ SE1716_A02_BE.sln\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:41:36.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BOs.csproj",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\BOs\\BOs.csproj",
+              "RelativeDocumentMoniker": "BOs\\BOs.csproj",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\BOs\\BOs.csproj",
+              "RelativeToolTip": "BOs\\BOs.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-03T14:27:56.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SystemAccountService.cs",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Services\\SystemAccountService.cs",
+              "RelativeDocumentMoniker": "Services\\SystemAccountService.cs",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Services\\SystemAccountService.cs",
+              "RelativeToolTip": "Services\\SystemAccountService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAkwBsAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:22:23.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NewsArticleRepository.cs",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Repositories\\NewsArticleRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\NewsArticleRepository.cs",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Repositories\\NewsArticleRepository.cs",
+              "RelativeToolTip": "Repositories\\NewsArticleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:20:48.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Services\\CategoryService.cs",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Services\\CategoryService.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAADgvzgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:19:45.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SystemAccountRepository.cs",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Repositories\\SystemAccountRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\SystemAccountRepository.cs",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Repositories\\SystemAccountRepository.cs",
+              "RelativeToolTip": "Repositories\\SystemAccountRepository.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:19:25.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ISystemAccountRepository.cs",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Repositories\\ISystemAccountRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ISystemAccountRepository.cs",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Repositories\\ISystemAccountRepository.cs",
+              "RelativeToolTip": "Repositories\\ISystemAccountRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:19:24.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "INewsArticleRepository.cs",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Repositories\\INewsArticleRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\INewsArticleRepository.cs",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Repositories\\INewsArticleRepository.cs",
+              "RelativeToolTip": "Repositories\\INewsArticleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:19:23.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Repositories\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ICategoryRepository.cs",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Repositories\\ICategoryRepository.cs",
+              "RelativeToolTip": "Repositories\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:18:48.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Repositories\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\CategoryRepository.cs",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Repositories\\CategoryRepository.cs",
+              "RelativeToolTip": "Repositories\\CategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:18:37.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TagDAO.cs",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\DAOs\\TagDAO.cs",
+              "RelativeDocumentMoniker": "DAOs\\TagDAO.cs",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\DAOs\\TagDAO.cs",
+              "RelativeToolTip": "DAOs\\TagDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:17:41.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SystemAccountDAO.cs",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\DAOs\\SystemAccountDAO.cs",
+              "RelativeDocumentMoniker": "DAOs\\SystemAccountDAO.cs",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\DAOs\\SystemAccountDAO.cs",
+              "RelativeToolTip": "DAOs\\SystemAccountDAO.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAuwDAAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:17:40.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NewsArticleDAO.cs",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\DAOs\\NewsArticleDAO.cs",
+              "RelativeDocumentMoniker": "DAOs\\NewsArticleDAO.cs",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\DAOs\\NewsArticleDAO.cs",
+              "RelativeToolTip": "DAOs\\NewsArticleDAO.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAjwHwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:17:38.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CategoryDAO.cs",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\DAOs\\CategoryDAO.cs",
+              "RelativeDocumentMoniker": "DAOs\\CategoryDAO.cs",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\DAOs\\CategoryDAO.cs",
+              "RelativeToolTip": "DAOs\\CategoryDAO.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAjwEwAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:16:56.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FunewsManagementSystemDbContext.cs",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\DAOs\\FunewsManagementSystemDbContext.cs",
+              "RelativeDocumentMoniker": "DAOs\\FunewsManagementSystemDbContext.cs",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\DAOs\\FunewsManagementSystemDbContext.cs",
+              "RelativeToolTip": "DAOs\\FunewsManagementSystemDbContext.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T12:30:19.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Program.cs",
+              "RelativeDocumentMoniker": "NguyenDangKhoi_ SE1716_A02_BE.sln\\Program.cs",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\NguyenDangKhoi_ SE1716_A02_BE.sln\\Program.cs",
+              "RelativeToolTip": "NguyenDangKhoi_ SE1716_A02_BE.sln\\Program.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T10:11:49.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\BOs\\DTOs\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "BOs\\DTOs\\LoginRequest.cs",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\BOs\\DTOs\\LoginRequest.cs",
+              "RelativeToolTip": "BOs\\DTOs\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T10:10:38.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\BOs\\DTOs\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "BOs\\DTOs\\ApiResponse.cs",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\BOs\\DTOs\\ApiResponse.cs",
+              "RelativeToolTip": "BOs\\DTOs\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T10:10:18.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\NguyenDangKhoi_ SE1716_A02_BE.sln\\appsettings.json",
+              "RelativeDocumentMoniker": "NguyenDangKhoi_ SE1716_A02_BE.sln\\appsettings.json",
+              "ToolTip": "D:\\Personal\\School\\ChuyenNghanh8\\PRN232\\Assignment02\\NguyenDangKhoi_ SE1716_A02_BE.sln\\NguyenDangKhoi_ SE1716_A02_BE.sln\\appsettings.json",
+              "RelativeToolTip": "NguyenDangKhoi_ SE1716_A02_BE.sln\\appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-02T14:24:49.867Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

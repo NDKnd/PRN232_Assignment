@@ -1,0 +1,94 @@
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\appsettings.Development.json
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\appsettings.json
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\NguyenDangKhoi_ SE1716_A02_BE.sln.staticwebassets.endpoints.json
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\NguyenDangKhoi_ SE1716_A02_BE.sln.exe
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\NguyenDangKhoi_ SE1716_A02_BE.sln.deps.json
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\NguyenDangKhoi_ SE1716_A02_BE.sln.runtimeconfig.json
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\NguyenDangKhoi_ SE1716_A02_BE.sln.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\NguyenDangKhoi_ SE1716_A02_BE.sln.pdb
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Azure.Core.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Azure.Identity.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.AspNetCore.OData.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.OData.Core.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.OData.Edm.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.OData.ModelBuilder.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.OpenApi.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.Spatial.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\System.ClientModel.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\System.Drawing.Common.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\System.Memory.Data.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\System.Runtime.Caching.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\System.Security.Permissions.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\System.Windows.Extensions.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\BOs.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\DAOs.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Repositories.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Services.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Services.pdb
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\BOs.pdb
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\DAOs.pdb
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\bin\Debug\net8.0\Repositories.pdb
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\obj\Debug\net8.0\NguyenDangKhoi_ SE1716_A02_BE.sln.csproj.AssemblyReference.cache
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\obj\Debug\net8.0\rpswa.dswa.cache.json
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\obj\Debug\net8.0\NguyenDangKhoi_ SE1716_A02_BE.sln.GeneratedMSBuildEditorConfig.editorconfig
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\obj\Debug\net8.0\NguyenDangKhoi_ SE1716_A02_BE.sln.AssemblyInfoInputs.cache
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\obj\Debug\net8.0\NguyenDangKhoi_ SE1716_A02_BE.sln.AssemblyInfo.cs
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\obj\Debug\net8.0\NguyenDangKhoi_ SE1716_A02_BE.sln.csproj.CoreCompileInputs.cache
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\obj\Debug\net8.0\NguyenDangKhoi_ SE1716_A02_BE.sln.MvcApplicationPartsAssemblyInfo.cs
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\obj\Debug\net8.0\NguyenDangKhoi_ SE1716_A02_BE.sln.MvcApplicationPartsAssemblyInfo.cache
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\obj\Debug\net8.0\rjimswa.dswa.cache.json
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\obj\Debug\net8.0\scopedcss\bundle\NguyenDangKhoi_ SE1716_A02_BE.sln.styles.css
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\obj\Debug\net8.0\staticwebassets.build.json
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\obj\Debug\net8.0\staticwebassets.build.json.cache
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\obj\Debug\net8.0\staticwebassets.development.json
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\obj\Debug\net8.0\NguyenDa.A5D80190.Up2Date
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\obj\Debug\net8.0\NguyenDangKhoi_ SE1716_A02_BE.sln.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\obj\Debug\net8.0\refint\NguyenDangKhoi_ SE1716_A02_BE.sln.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\obj\Debug\net8.0\NguyenDangKhoi_ SE1716_A02_BE.sln.pdb
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\obj\Debug\net8.0\NguyenDangKhoi_ SE1716_A02_BE.sln.genruntimeconfig.cache
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\obj\Debug\net8.0\ref\NguyenDangKhoi_ SE1716_A02_BE.sln.dll
+D:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\NguyenDangKhoi_ SE1716_A02_BE.sln\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

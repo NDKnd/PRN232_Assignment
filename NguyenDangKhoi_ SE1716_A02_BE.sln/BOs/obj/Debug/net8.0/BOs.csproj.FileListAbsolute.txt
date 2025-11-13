@@ -1,0 +1,14 @@
+D:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\BOs\bin\Debug\net8.0\BOs.deps.json
+D:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\BOs\bin\Debug\net8.0\BOs.runtimeconfig.json
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\BOs\bin\Debug\net8.0\BOs.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\BOs\bin\Debug\net8.0\BOs.pdb
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\BOs\obj\Debug\net8.0\BOs.csproj.AssemblyReference.cache
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\BOs\obj\Debug\net8.0\BOs.GeneratedMSBuildEditorConfig.editorconfig
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\BOs\obj\Debug\net8.0\BOs.AssemblyInfoInputs.cache
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\BOs\obj\Debug\net8.0\BOs.AssemblyInfo.cs
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\BOs\obj\Debug\net8.0\BOs.csproj.CoreCompileInputs.cache
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\BOs\obj\Debug\net8.0\BOs.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\BOs\obj\Debug\net8.0\refint\BOs.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\BOs\obj\Debug\net8.0\BOs.pdb
+D:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\BOs\obj\Debug\net8.0\BOs.genruntimeconfig.cache
+D:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\BOs\obj\Debug\net8.0\ref\BOs.dll

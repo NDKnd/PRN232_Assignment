@@ -1,0 +1,17 @@
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\Repositories\bin\Debug\net8.0\Repositories.deps.json
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\Repositories\bin\Debug\net8.0\Repositories.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\Repositories\bin\Debug\net8.0\Repositories.pdb
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\Repositories\bin\Debug\net8.0\BOs.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\Repositories\bin\Debug\net8.0\DAOs.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\Repositories\bin\Debug\net8.0\DAOs.pdb
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\Repositories\bin\Debug\net8.0\BOs.pdb
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\Repositories\obj\Debug\net8.0\Repositories.csproj.AssemblyReference.cache
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\Repositories\obj\Debug\net8.0\Repositories.GeneratedMSBuildEditorConfig.editorconfig
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\Repositories\obj\Debug\net8.0\Repositories.AssemblyInfoInputs.cache
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\Repositories\obj\Debug\net8.0\Repositories.AssemblyInfo.cs
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\Repositories\obj\Debug\net8.0\Repositories.csproj.CoreCompileInputs.cache
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\Repositories\obj\Debug\net8.0\Reposito.787EC4B2.Up2Date
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\Repositories\obj\Debug\net8.0\Repositories.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\Repositories\obj\Debug\net8.0\refint\Repositories.dll
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\Repositories\obj\Debug\net8.0\Repositories.pdb
+d:\Personal\School\ChuyenNghanh8\PRN232\Assignment02\NguyenDangKhoi_ SE1716_A02_BE.sln\Repositories\obj\Debug\net8.0\ref\Repositories.dll

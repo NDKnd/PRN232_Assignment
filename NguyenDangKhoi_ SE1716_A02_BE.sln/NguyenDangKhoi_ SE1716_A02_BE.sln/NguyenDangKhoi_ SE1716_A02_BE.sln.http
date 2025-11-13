@@ -1,0 +1,6 @@
+@NguyenDangKhoi__SE1716_A02_BE.sln_HostAddress = http://localhost:5027
+
+GET {{NguyenDangKhoi__SE1716_A02_BE.sln_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
